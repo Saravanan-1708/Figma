@@ -34,7 +34,7 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
-'''
+```
 
     <!DOCTYPE html>
 <html>
@@ -51,10 +51,10 @@ Figma
 </html>
 
 
-'''
+```
 
 ## OUTPUT:
-
+s
 ![alt text](<Screenshot 2026-12-08 144100.png>)
 
 
