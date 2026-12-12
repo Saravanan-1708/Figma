@@ -1,5 +1,6 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:12/12/26
+## REf no:26008206
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -33,9 +34,29 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+'''
 
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box" ><div class="rectangle" ></div></div>
+</body>
+</html>
+
+
+'''
 
 ## OUTPUT:
+
+![alt text](<Screenshot 2026-12-08 144100.png>)
+
 
 
 ## RESULT:
